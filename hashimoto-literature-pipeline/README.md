@@ -221,6 +221,7 @@ To reproduce the experiment:
 4. Configure the NCBI contact email.
 ## $env:ENTREZ_EMAIL="your.email@example.com"
 5. Start the Ollama server.
+## ollama serve > /tmp/ollama.log 2>&1 &
 6. Run the pipeline:
 
 ```bash

@@ -26,10 +26,12 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+from dotenv import load_dotenv
 
 import requests
 from Bio import Entrez
 
+load_dotenv()
 
 # ============================================================
 # 1. CONFIGURATION
